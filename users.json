@@ -1,0 +1,20 @@
+{
+    "datasphere@cosmossales.com": {
+        "password": "111111",
+        "license": "F5D7FBD27A22CA98",
+        "license_expiry": "2026-02-08T11:48:50.887477"
+    },
+    "datas@cosmossales.com": {
+        "password": "123321",
+        "registered_at": "2026-01-13T17:22:14.597215"
+    },
+    "test@gmail.com": {
+        "password": "120120",
+        "registered_at": "2026-01-13T17:25:34.029372"
+    },
+    "test2@gmail.com": {
+        "password": "120120",
+        "license": "AC13912429BAA73E",
+        "license_expiry": "2026-01-14T17:42:53.305362"
+    }
+}
